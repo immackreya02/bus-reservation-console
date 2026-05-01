@@ -1,0 +1,2 @@
+admin,admin123,admin
+Immack,imma,customer,Reya Immaculate,8148850209,immareya@gmail.com,RES1|
