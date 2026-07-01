@@ -21,5 +21,4 @@ The Bus Reservation System is a console-based application developed to manage bu
 2. Run the generated executable.
 3. Follow the on-screen menu to perform reservation operations.
 
-📸 Output
 The program runs entirely in the terminal/console and displays a menu for booking, cancellation, and viewing reservation details.
